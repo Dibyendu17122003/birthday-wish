@@ -1023,3 +1023,151 @@ body {
     color: white;
     z-index: 10000000000000000;
 }
+/* ================= MOBILE RESPONSIVE FIX ================= */
+@media (max-width: 768px){
+
+    body{
+        overflow-x: hidden;
+    }
+
+    .content{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .content .left,
+    .content .right{
+        width: 100%;
+    }
+
+    /* TITLE SIZE FIX */
+    .title{
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    /* HAT POSITION */
+    .title .hat{
+        right: -40px;
+        top: -80px !important;
+        width: 80px;
+    }
+
+    .title .hat img{
+        width: 80px;
+    }
+
+    /* DATE BOX */
+    .date__of__birth{
+        width: 220px !important;
+        height: 45px !important;
+    }
+
+    .date__of__birth span{
+        font-size: 1rem;
+    }
+
+    /* BUTTON */
+    #btn__letter{
+        width: 200px;
+        font-size: 0.9rem;
+        padding: 8px;
+    }
+
+    /* IMAGE PROFILE */
+    .content .right .image{
+        width: 200px;
+        height: 200px;
+    }
+
+    /* NAME BADGE */
+    .name span{
+        font-size: 1.2rem;
+    }
+
+    /* BALLOONS */
+    .right .balloon_one{
+        top: 0;
+        left: -40px;
+    }
+
+    .right .balloon_two{
+        right: -30px;
+        top: 120px;
+    }
+
+    .right .balloon_one img,
+    .right .balloon_two img{
+        width: 70px !important;
+    }
+
+    /* POPUP LETTER */
+    .boxMail .boxMail-container{
+        width: 90%;
+        height: auto;
+        flex-direction: column;
+    }
+
+    .boxMail .card1,
+    .boxMail .card2{
+        width: 100% !important;
+        height: auto;
+    }
+
+    .boxMail .card1{
+        padding: 20px;
+    }
+
+    .boxMail .card2 h2{
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    .boxMail .card2 h3{
+        font-size: 18px;
+        padding-left: 20px;
+    }
+
+    .imageCute2 img{
+        width: 30px;
+    }
+
+}
+
+/* EXTRA SMALL DEVICES */
+@media (max-width: 480px){
+
+    .title{
+        font-size: 1.4rem;
+    }
+
+    .content .right .image{
+        width: 160px;
+        height: 160px;
+    }
+
+    .name span{
+        font-size: 1rem;
+    }
+
+    #btn__letter{
+        width: 180px;
+        font-size: 0.8rem;
+    }
+
+    .date__of__birth{
+        width: 180px !important;
+        height: 40px !important;
+    }
+
+    .date__of__birth span{
+        font-size: 0.9rem;
+    }
+
+    .boxMail .card2 h2{
+        font-size: 14px;
+    }
+
+}
